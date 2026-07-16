@@ -1,8 +1,8 @@
 name = "武器"
-version = "1.0.0"
+version = "1.0.1"
 description = [[这是武器哇哇哇
 ]]
-author = "夜廻"
+author = "fourtreasure"
 forumthread = ""
 
 api_version = 10
