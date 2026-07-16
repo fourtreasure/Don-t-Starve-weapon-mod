@@ -13,8 +13,8 @@ STRINGS.CHARACTERS.GENERIC.DESCRIBE.XYZ_Y = "小夜子的冰山一角"
 
 
 AddRecipe2(
-    "xyz_y",       --活木                     --紫宝石                   --噩梦燃料
-    {Ingredient("livinglog", 1), Ingredient("purplegem", 1),Ingredient("nightmarefuel", 5)},
+    "xyz_y",       --木头                     --燧石                   --金矿
+    {Ingredient("log", 5), Ingredient("flint", 5),Ingredient("goldnugget", 5)},
     TECH.NONE,
     {
         atlas="images/xyz_y.xml",

@@ -72,10 +72,10 @@ local function fn()
     inst.components.weapon:SetElectric()
     -------
 
-    inst:AddComponent("tool")
-    inst.components.tool:SetAction(ACTIONS.CHOP, 2)--斧头
-    inst.components.tool:SetAction(ACTIONS.MINE, 2)
-    inst.components.tool:SetAction(ACTIONS.NET, 2)--
+    -- inst:AddComponent("tool")
+    -- inst.components.tool:SetAction(ACTIONS.CHOP, 2)--斧头
+    -- inst.components.tool:SetAction(ACTIONS.MINE, 2)
+    -- inst.components.tool:SetAction(ACTIONS.NET, 2)--
 
     --inst:AddComponent("finiteuses")
     --inst.components.finiteuses:SetMaxUses(500)
