@@ -67,7 +67,10 @@ local function fn()
     end
 
     inst:AddComponent("weapon")
+    -- 武器伤害
     inst.components.weapon:SetDamage(400)
+    -- 攻击距离
+    inst.components.weapon:SetRange(2)
     inst.components.weapon:SetOnAttack(OnAttack)
     inst.components.weapon:SetElectric()
     -------
