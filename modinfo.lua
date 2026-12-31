@@ -1,5 +1,5 @@
 name = "武器"
-version = "1.0.2"
+version = "1.2.0"
 description = [[这是武器哇哇哇
 ]]
 author = "fourtreasure"
